@@ -1,7 +1,8 @@
 {
   "expo": {
-    "name": "thoughtly-temp",
-    "slug": "thoughtly-temp",
+    "name": "Thoughtly",
+    "slug": "thoughtly",
+    "scheme": "thoughtly",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -10,7 +11,7 @@
     "splash": {
       "image": "./assets/splash-icon.png",
       "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
+      "backgroundColor": "#FFF8F0"
     },
     "ios": {
       "supportsTablet": true
@@ -25,6 +26,18 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      "expo-router",
+      "expo-sqlite",
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/icon.png",
+          "color": "#7C6AF7"
+        }
+      ],
+      "@react-native-community/datetimepicker"
+    ]
   }
 }
